@@ -1,6 +1,6 @@
 {
   "example": false,
-  "updated_at": "2026-12-03T08:14:29+00:00",
+  "updated_at": "2026-12-05T15:56:28+00:00",
   "seller": {
     "name": "Factory D",
     "wallapop_url": "https://es.wallapop.com/user/factoryd-474056108",
@@ -8,38 +8,44 @@
     "tagline": "Electrodomésticos nuevos con tara, con garantía.",
     "about": "En Factory D vendemos electrodomésticos nuevos con pequeños defectos estéticos: frigoríficos, lavadoras, congeladores, hornos y equipamiento para hostelería. Cada aparato indica en su anuncio la garantía que incluye.",
     "reviews": 5,
-    "sales": 110
+    "sales": 117
   },
   "items": [
     {
-      "id": "placa-de-induccion-cata-3-fuegos-1329866945",
-      "title": "Placa de Inducción Cata 3 Fuegos",
-      "price": 185.0,
+      "id": "vitrina-expositor-coca-cola-cristal-1282557852",
+      "title": "Vitrina Expositor Coca-Cola Cristal",
+      "price": 250.0,
       "currency": "EUR",
-      "category": "Cocina",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/placa-de-induccion-cata-3-fuegos-1329866945",
+      "category": "Hostelería",
+      "image": "https://cdn.wallapop.com/images/10420/l7/ln/__/c10420p1282557852/i6622050372.jpg?pictureSize=W800",
+      "images": [
+        "https://cdn.wallapop.com/images/10420/l7/ln/__/c10420p1282557852/i6622050372.jpg?pictureSize=W800",
+        "https://cdn.wallapop.com/images/10420/l7/ln/__/c10420p1282557852/i6622050397.jpg?pictureSize=W800",
+        "https://cdn.wallapop.com/images/10420/l7/ln/__/c10420p1282557852/i6622050407.jpg?pictureSize=W800",
+        "https://cdn.wallapop.com/images/10420/l7/ln/__/c10420p1282557852/i6622050414.jpg?pictureSize=W800",
+        "https://cdn.wallapop.com/images/10420/l7/ln/__/c10420p1282557852/i6622050421.jpg?pictureSize=W800"
+      ],
+      "url": "https://es.wallapop.com/item/vitrina-expositor-coca-cola-cristal-1282557852",
       "reserved": false,
       "shipping": false,
       "warranty": null,
       "condition": null,
-      "size": null
+      "size": "190 × 50 cm"
     },
     {
-      "id": "horno-encastrable-beko-72l-multifuncion-1329863655",
-      "title": "Horno Encastrable Beko 72L Multifunción",
-      "price": 240.0,
+      "id": "frigorifico-combi-johnson-blanco-177x55cm-1329128784",
+      "title": "Frigorífico Combi Johnson Blanco 177x55cm",
+      "price": 299.0,
       "currency": "EUR",
-      "category": "Cocina",
+      "category": "Frigoríficos",
       "image": null,
       "images": [],
-      "url": "https://es.wallapop.com/item/horno-encastrable-beko-72l-multifuncion-1329863655",
+      "url": "https://es.wallapop.com/item/frigorifico-combi-johnson-blanco-177x55cm-1329128784",
       "reserved": false,
       "shipping": false,
       "warranty": null,
       "condition": null,
-      "size": null
+      "size": "177 × 55 cm"
     },
     {
       "id": "secadora-beko-8-kg-bomba-de-calor-1329858835",
@@ -50,6 +56,21 @@
       "image": null,
       "images": [],
       "url": "https://es.wallapop.com/item/secadora-beko-8-kg-bomba-de-calor-1329858835",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": null
+    },
+    {
+      "id": "placa-de-induccion-cata-3-fuegos-1329866945",
+      "title": "Placa de Inducción Cata 3 Fuegos",
+      "price": 185.0,
+      "currency": "EUR",
+      "category": "Cocina",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/placa-de-induccion-cata-3-fuegos-1329866945",
       "reserved": false,
       "shipping": false,
       "warranty": null,
@@ -80,21 +101,6 @@
       "image": null,
       "images": [],
       "url": "https://es.wallapop.com/item/microondas-thulos-20l-con-grill-blanco-1329846139",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
-      "id": "microondas-nevir-20-litros-negro-1329844800",
-      "title": "Microondas Nevir 20 Litros Negro",
-      "price": 59.0,
-      "currency": "EUR",
-      "category": "Cocina",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/microondas-nevir-20-litros-negro-1329844800",
       "reserved": false,
       "shipping": false,
       "warranty": null,
@@ -192,21 +198,6 @@
       "size": null
     },
     {
-      "id": "frigorifico-combi-johnson-blanco-177x55cm-1329128784",
-      "title": "Frigorífico Combi Johnson Blanco 177x55cm",
-      "price": 299.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-combi-johnson-blanco-177x55cm-1329128784",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": "177 × 55 cm"
-    },
-    {
       "id": "frigorifico-combi-beko-no-frost-grafito-1329088811",
       "title": "Frigorífico Combi Beko No Frost Grafito",
       "price": 450.0,
@@ -237,36 +228,6 @@
       "size": null
     },
     {
-      "id": "frigorifico-y-congelador-infiniton-side-by-side-1313726401",
-      "title": "Frigorífico y Congelador Infiniton Side by Side",
-      "price": 650.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-y-congelador-infiniton-side-by-side-1313726401",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
-      "id": "congelador-vertical-infiniton-185x60-cm-blanco-1313699505",
-      "title": "Congelador Vertical Infiniton 185x60 cm Blanco",
-      "price": 390.0,
-      "currency": "EUR",
-      "category": "Congeladores",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/congelador-vertical-infiniton-185x60-cm-blanco-1313699505",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": "185 × 60 cm"
-    },
-    {
       "id": "frigorifico-infiniton-1-puerta-185x60-cm-blanco-1313697346",
       "title": "Frigorífico Infiniton 1 Puerta 185x60 cm Blanco",
       "price": 320.0,
@@ -280,36 +241,6 @@
       "warranty": null,
       "condition": null,
       "size": "185 × 60 cm"
-    },
-    {
-      "id": "frigorifico-infiniton-2-puertas-gris-1313693659",
-      "title": "Frigorífico Infiniton 2 Puertas Gris",
-      "price": 170.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-infiniton-2-puertas-gris-1313693659",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
-      "id": "frigorifico-infiniton-2-puertas-negro-1313692240",
-      "title": "Frigorífico Infiniton 2 Puertas Negro",
-      "price": 170.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-infiniton-2-puertas-negro-1313692240",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
     },
     {
       "id": "frigorifico-expositor-bomann-negro-1259901990",
@@ -352,27 +283,6 @@
       "warranty": null,
       "condition": null,
       "size": null
-    },
-    {
-      "id": "vitrina-expositor-coca-cola-cristal-1282557852",
-      "title": "Vitrina Expositor Coca-Cola Cristal",
-      "price": 250.0,
-      "currency": "EUR",
-      "category": "Hostelería",
-      "image": "https://cdn.wallapop.com/images/10420/l7/ln/__/c10420p1282557852/i6622050372.jpg?pictureSize=W800",
-      "images": [
-        "https://cdn.wallapop.com/images/10420/l7/ln/__/c10420p1282557852/i6622050372.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l7/ln/__/c10420p1282557852/i6622050397.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l7/ln/__/c10420p1282557852/i6622050407.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l7/ln/__/c10420p1282557852/i6622050414.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l7/ln/__/c10420p1282557852/i6622050421.jpg?pictureSize=W800"
-      ],
-      "url": "https://es.wallapop.com/item/vitrina-expositor-coca-cola-cristal-1282557852",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": "190 × 50 cm"
     },
     {
       "id": "frigorifico-bomann-pequeno-con-congelador-1280522637",
@@ -456,28 +366,6 @@
         "https://cdn.wallapop.com/images/10420/l3/rk/__/c10420p1276115293/i6581511892.jpg?pictureSize=W800"
       ],
       "url": "https://es.wallapop.com/item/frigorifico-bomann-blanco-145x50cm-1276115293",
-      "reserved": false,
-      "shipping": false,
-      "warranty": "2 años",
-      "condition": "Nuevo con tara",
-      "size": "145 × 50 cm"
-    },
-    {
-      "id": "frigorifico-combi-bomann-inox-145x50cm-1276112117",
-      "title": "Frigorífico Combi Bomann Inox 145x50cm",
-      "price": 200.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": "https://cdn.wallapop.com/images/10420/l3/ri/__/c10420p1276112117/i6581495736.jpg?pictureSize=W800",
-      "images": [
-        "https://cdn.wallapop.com/images/10420/l3/ri/__/c10420p1276112117/i6581495736.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/ri/__/c10420p1276112117/i6581495877.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/ri/__/c10420p1276112117/i6581495924.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/ri/__/c10420p1276112117/i6581495980.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/ri/__/c10420p1276112117/i6581496021.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/ri/__/c10420p1276112117/i6581496060.jpg?pictureSize=W800"
-      ],
-      "url": "https://es.wallapop.com/item/frigorifico-combi-bomann-inox-145x50cm-1276112117",
       "reserved": false,
       "shipping": false,
       "warranty": "2 años",
