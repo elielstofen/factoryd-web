@@ -1,6 +1,6 @@
 {
   "example": false,
-  "updated_at": "2026-12-17T13:45:27+00:00",
+  "updated_at": "2026-12-18T13:21:46+00:00",
   "seller": {
     "name": "Factory D",
     "wallapop_url": "https://es.wallapop.com/user/factoryd-474056108",
@@ -8,9 +8,39 @@
     "tagline": "Electrodomésticos nuevos con tara, con garantía.",
     "about": "En Factory D vendemos electrodomésticos nuevos con pequeños defectos estéticos: frigoríficos, lavadoras, congeladores, hornos y equipamiento para hostelería. Cada aparato indica en su anuncio la garantía que incluye.",
     "reviews": 5,
-    "sales": 117
+    "sales": 119
   },
   "items": [
+    {
+      "id": "lavadora-cecotec-bolero-8-kg-inverter-1333585627",
+      "title": "Lavadora cecotec bolero 8 kg inverter.",
+      "price": 190.0,
+      "currency": "EUR",
+      "category": "Lavadoras y secadoras",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/lavadora-cecotec-bolero-8-kg-inverter-1333585627",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": null
+    },
+    {
+      "id": "frigorifico-combi-cecotec-no-frost-185x60-1333674495",
+      "title": "Frigorífico Combi Cecotec No Frost 185x60",
+      "price": 380.0,
+      "currency": "EUR",
+      "category": "Frigoríficos",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/frigorifico-combi-cecotec-no-frost-185x60-1333674495",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": null
+    },
     {
       "id": "lavavajillas-cecotec-bolero-aguazero-6203-1333750903",
       "title": "Lavavajillas Cecotec Bolero Aguazero 6203",
@@ -50,21 +80,6 @@
       "image": null,
       "images": [],
       "url": "https://es.wallapop.com/item/lavavajillas-cecotec-bolero-aguazero-6710-1333750436",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
-      "id": "frigorifico-combi-cecotec-no-frost-185x60-1333674495",
-      "title": "Frigorífico Combi Cecotec No Frost 185x60",
-      "price": 380.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-combi-cecotec-no-frost-185x60-1333674495",
       "reserved": false,
       "shipping": false,
       "warranty": null,
@@ -115,51 +130,6 @@
       "warranty": null,
       "condition": null,
       "size": "203 × 60 cm"
-    },
-    {
-      "id": "frigorifico-cecotec-puerta-cristal-blanco-186x60cm-1333590730",
-      "title": "Frigorifico Cecotec puerta cristal blanco 186x60cm",
-      "price": 320.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-cecotec-puerta-cristal-blanco-186x60cm-1333590730",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": "186 × 60 cm"
-    },
-    {
-      "id": "frigorifico-cecotec-puerta-cristal-negro-200x60cm-1333588813",
-      "title": "Frigorifico cecotec puerta cristal negro 200x60cm",
-      "price": 390.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-cecotec-puerta-cristal-negro-200x60cm-1333588813",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": "200 × 60 cm"
-    },
-    {
-      "id": "lavadora-cecotec-bolero-8-kg-inverter-1333585627",
-      "title": "Lavadora cecotec bolero 8 kg inverter.",
-      "price": 190.0,
-      "currency": "EUR",
-      "category": "Lavadoras y secadoras",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/lavadora-cecotec-bolero-8-kg-inverter-1333585627",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
     },
     {
       "id": "lavadora-cecotec-bolero-dresscode-8-kg-inverter-1333584134",
@@ -649,6 +619,36 @@
       "warranty": "2 años",
       "condition": "Nuevo con tara",
       "size": "145 × 50 cm"
+    },
+    {
+      "id": "frigorifico-bomann-blanco-145x50cm-1276115293",
+      "title": "Frigorífico Bomann Blanco 145x50cm",
+      "price": 180.0,
+      "currency": "EUR",
+      "category": "Frigoríficos",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/frigorifico-bomann-blanco-145x50cm-1276115293",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": "145 × 50 cm"
+    },
+    {
+      "id": "vitrina-expositor-comida-caliente-self-service-1262240569",
+      "title": "Vitrina expositor comida caliente self service",
+      "price": 395.0,
+      "currency": "EUR",
+      "category": "Hostelería",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/vitrina-expositor-comida-caliente-self-service-1262240569",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": null
     }
   ]
 }
