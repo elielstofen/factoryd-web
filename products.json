@@ -1,6 +1,6 @@
 {
   "example": false,
-  "updated_at": "2026-12-22T14:37:27+00:00",
+  "updated_at": "2026-12-23T14:20:18+00:00",
   "seller": {
     "name": "Factory D",
     "wallapop_url": "https://es.wallapop.com/user/factoryd-474056108",
@@ -8,9 +8,24 @@
     "tagline": "Electrodomésticos nuevos con tara, con garantía.",
     "about": "En Factory D vendemos electrodomésticos nuevos con pequeños defectos estéticos: frigoríficos, lavadoras, congeladores, hornos y equipamiento para hostelería. Cada aparato indica en su anuncio la garantía que incluye.",
     "reviews": 5,
-    "sales": 122
+    "sales": 125
   },
   "items": [
+    {
+      "id": "lavavajillas-whirlpool-14-servicios-blanco-1333750686",
+      "title": "Lavavajillas Whirlpool 14 Servicios Blanco",
+      "price": 290.0,
+      "currency": "EUR",
+      "category": "Lavavajillas",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/lavavajillas-whirlpool-14-servicios-blanco-1333750686",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": null
+    },
     {
       "id": "frigorifico-combi-cecotec-no-frost-185x60-1333674495",
       "title": "Frigorífico Combi Cecotec No Frost 185x60",
@@ -57,21 +72,6 @@
       "size": null
     },
     {
-      "id": "lavavajillas-whirlpool-14-servicios-blanco-1333750686",
-      "title": "Lavavajillas Whirlpool 14 Servicios Blanco",
-      "price": 290.0,
-      "currency": "EUR",
-      "category": "Lavavajillas",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/lavavajillas-whirlpool-14-servicios-blanco-1333750686",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
       "id": "lavavajillas-cecotec-bolero-aguazero-6710-1333750436",
       "title": "Lavavajillas Cecotec Bolero Aguazero 6710",
       "price": 320.0,
@@ -100,21 +100,6 @@
       "warranty": null,
       "condition": null,
       "size": null
-    },
-    {
-      "id": "frigorifico-combi-beko-no-frost-203x60cm-inox-1333670752",
-      "title": "Frigorífico Combi Beko No Frost 203x60cm Inox",
-      "price": 350.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-combi-beko-no-frost-203x60cm-inox-1333670752",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": "203 × 60 cm"
     },
     {
       "id": "frigorifico-hotpoint-blanco-203x60cm-1333593400",
@@ -423,21 +408,6 @@
       "size": null
     },
     {
-      "id": "frigorifico-combi-beko-no-frost-grafito-1329088811",
-      "title": "Frigorífico Combi Beko No Frost Grafito",
-      "price": 450.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-combi-beko-no-frost-grafito-1329088811",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
       "id": "frigorifico-combi-beko-no-frost-blanco-1329079107",
       "title": "Frigorífico Combi Beko No Frost Blanco",
       "price": 399.0,
@@ -530,28 +500,6 @@
       "warranty": "2 años",
       "condition": "Nuevo con tara",
       "size": null
-    },
-    {
-      "id": "frigorifico-bomann-blanco-145x55cm-1276117912",
-      "title": "Frigorífico Bomann Blanco 145x55cm",
-      "price": 240.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276117912/i6581525736.jpg?pictureSize=W800",
-      "images": [
-        "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276117912/i6581525736.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276117912/i6581525762.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276117912/i6581525774.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276117912/i6581525781.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276117912/i6581525793.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276117912/i6581525800.jpg?pictureSize=W800"
-      ],
-      "url": "https://es.wallapop.com/item/frigorifico-bomann-blanco-145x55cm-1276117912",
-      "reserved": false,
-      "shipping": false,
-      "warranty": "2 años",
-      "condition": "Nuevo con tara",
-      "size": "145 × 55 cm"
     },
     {
       "id": "frigorifico-combi-bomann-negro-145x50cm-1276116970",
@@ -649,6 +597,51 @@
       "warranty": null,
       "condition": null,
       "size": null
+    },
+    {
+      "id": "frigorifico-bomann-85x44cm-negro-1270331026",
+      "title": "Frigorífico Bomann 85x44cm Negro",
+      "price": 130.0,
+      "currency": "EUR",
+      "category": "Frigoríficos",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/frigorifico-bomann-85x44cm-negro-1270331026",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": "85 × 44 cm"
+    },
+    {
+      "id": "congelador-3-cajones-bomann-85x44-cm-blanco-1270330802",
+      "title": "Congelador 3 cajones Bomann 85x44 cm Blanco",
+      "price": 130.0,
+      "currency": "EUR",
+      "category": "Congeladores",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/congelador-3-cajones-bomann-85x44-cm-blanco-1270330802",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": "85 × 44 cm"
+    },
+    {
+      "id": "frigorifico-bomann-85x44cm-blanco-1270330260",
+      "title": "Frigorífico Bomann 85x44cm Blanco",
+      "price": 130.0,
+      "currency": "EUR",
+      "category": "Frigoríficos",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/frigorifico-bomann-85x44cm-blanco-1270330260",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": "85 × 44 cm"
     }
   ]
 }
