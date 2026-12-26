@@ -1,6 +1,6 @@
 {
   "example": false,
-  "updated_at": "2026-12-25T14:17:25+00:00",
+  "updated_at": "2026-12-26T13:43:37+00:00",
   "seller": {
     "name": "Factory D",
     "wallapop_url": "https://es.wallapop.com/user/factoryd-474056108",
@@ -11,6 +11,21 @@
     "sales": 125
   },
   "items": [
+    {
+      "id": "lavavajillas-cecotec-bolero-aguazero-6203-1333750903",
+      "title": "Lavavajillas Cecotec Bolero Aguazero 6203",
+      "price": 250.0,
+      "currency": "EUR",
+      "category": "Lavavajillas",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/lavavajillas-cecotec-bolero-aguazero-6203-1333750903",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": null
+    },
     {
       "id": "lavavajillas-whirlpool-14-servicios-blanco-1333750686",
       "title": "Lavavajillas Whirlpool 14 Servicios Blanco",
@@ -50,21 +65,6 @@
       "image": null,
       "images": [],
       "url": "https://es.wallapop.com/item/secadora-beko-8-kg-bomba-de-calor-1329858835",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
-      "id": "lavavajillas-cecotec-bolero-aguazero-6203-1333750903",
-      "title": "Lavavajillas Cecotec Bolero Aguazero 6203",
-      "price": 250.0,
-      "currency": "EUR",
-      "category": "Lavavajillas",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/lavavajillas-cecotec-bolero-aguazero-6203-1333750903",
       "reserved": false,
       "shipping": false,
       "warranty": null,
