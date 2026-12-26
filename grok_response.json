@@ -1,0 +1,204 @@
+{
+  "created_at": 1798292564,
+  "completed_at": 1798292617,
+  "id": "00467910-d55e-9f2d-a39a-a9ddb7aef384",
+  "max_output_tokens": null,
+  "model": "grok-4.7",
+  "object": "response",
+  "output": [
+    {
+      "id": "rs_00467910-d55e-9f2d-a39a-a9ddb7aef384",
+      "summary": [
+        {
+          "text": "Voy a abrir únicamente el perfil de Wallapop indicado y extraer los productos en venta.",
+          "type": "summary_text"
+        }
+      ],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "0ulXTiQoYqerMYdO6CjJxivETcB+Iw75n9c7K8ItOIjCGsZPTZ87XnqxRq0kf2ermSNfev9efRwV8z79dk2hBN63oD5kwUm7oBE3Mw/p82TLQgIHBZV50yrV6qrcQtN0jyKjnx41FLDYxPaibbU6nevr5ixHb/G0YhUeduOytNTi513Vw8Ovka2gtr9zK0yAOOHqdCCcaQwaPbowqVFWj9lzYic0DGoEuyl8zn+NlUo77NOw+/EP93QQbi13W3GtAV2beuaSLhiV7uo/c3qdH363NsmxyURRIolPToRFcHiBONVvfnXFBtSwZcDCmQfLydkKE8ut/twHGszPaB+tYHrcEiV7BrNZtsrOrIF9ATbi2b8aoOyfkXvOKRddPzXN61o9b1MTAud/z1t6oTKG43lfaxwH1+pqohocvEg"
+    },
+    {
+      "content": [
+        {
+          "type": "output_text",
+          "text": "Voy a abrir únicamente esa página de perfil y extraer solo lo que aparezca ahí.",
+          "logprobs": [],
+          "annotations": []
+        }
+      ],
+      "id": "msg_00467910-d55e-9f2d-a39a-a9ddb7aef384",
+      "role": "assistant",
+      "type": "message",
+      "status": "completed"
+    },
+    {
+      "id": "ws_00467910-d55e-9f2d-a39a-a9ddb7aef384_call-316b4e5f-aa89-4fe6-a49c-9d8f1c619637-0",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "open_page",
+        "url": "https://es.wallapop.com/user/factoryd-474056108"
+      }
+    },
+    {
+      "id": "ws_00467910-d55e-9f2d-a39a-a9ddb7aef384_call-316b4e5f-aa89-4fe6-a49c-9d8f1c619637-1",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "site:es.wallapop.com/user/factoryd-474056108",
+        "sources": []
+      }
+    },
+    {
+      "id": "tco_00467910-d55e-9f2d-a39a-a9ddb7aef384_call-316b4e5f-aa89-4fe6-a49c-9d8f1c619637-1",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "tco_00467910-d55e-9f2d-a39a-a9ddb7aef384_call-316b4e5f-aa89-4fe6-a49c-9d8f1c619637-1_sDT4yg+fTKbx64slVrVa1mzvYOF4/zUAs9H22xHpeGzSBXaEo7NFMjxm0rnmXRzVO32zG1WTOMylEbaPui20kvbllUezsGrbs9I"
+    },
+    {
+      "id": "tco_00467910-d55e-9f2d-a39a-a9ddb7aef384_call-316b4e5f-aa89-4fe6-a49c-9d8f1c619637-0",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "tco_00467910-d55e-9f2d-a39a-a9ddb7aef384_call-316b4e5f-aa89-4fe6-a49c-9d8f1c619637-0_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"
+    },
+    {
+      "id": "rs_00467910-d55e-9f2d-a39a-a9ddb7aef384",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "wNHJBaOi3833BA7CXNY/vhfEb+tJLuYamDMj3wH0/Ac+gJWiWCt/ldOudelSH26LUXtnvfMZ+lwisE4hZPGaPDglPgRybR+tm+Vl76svtSXaj+eV+kO12jYMFrQ1gQjeIzrhU64T+GUKFFu3eUzVBiY2+OQ1QTRQtMAuOI3pe9Uopm+9aREnmOSROkA3j9+9eojoNFIT8IWmTuwSNr55y+m/5MlH9NtuT+oEPGWcqsHEJnxp0Tx5BhwKLLED+fLcU6opvoqppn7ChbOU1vnb771GN99whcJnftrsrMj9RaUy0vvGNuIIR/1ffSIe8fqmpTrb753PVzMDaNX5J4/ENKEW9+uzExeXE8mxflr/N71DjK8/cgXMsmRb0rOnytF7MVTgbwHBKuvAi4sQqAdyMLRdNT+u3tO+LSxCypTmMQLXId/NTP0x0o+F8dxCNcwVeLXYYLpgvNb9UgR1+oT+vlu1kNZ5FrxeXgAhy6nJ9bi6UPM8zI6XY8Il/BNN48zo7KjiwbXsezLgASBzR3awhH8dRkeMotBm4wCXcYoB64H5J0S0iSQm9LVdw5U+eTsCxr6nEKt8aTzLSrpagQ5rc+80xjGb1wZVuQodGEcyUcmFw2rKFgLBMauNgeLYT1uzVvOOYixj/L+9V7KA4J8OFPS40JERiTsNosPDdZDdIAWWVuju/Z19K9fCLqdBIxyZaTsNYZNnhe4hYtSbc0q4xKoPhrsSIAqoMDzPIOuWhuf4sBukLt5GTnTzgKf3uFz25dIf+9W1XAAK/qVgEgMU5IZz9++OQHpo6T2th327btg92KrESaqn6kS8zv+d9TecPbEyIw4Gl+dK7T3DltCKhdxTuAgbYPwzQU8504wsIYFRUAQ4yd87PWDdtdo5iQnxhRylTEgXVEJK"
+    },
+    {
+      "content": [
+        {
+          "type": "output_text",
+          "text": "La página del perfil ya está abierta. Voy a buscar en ese mismo contenido las URLs de fotos, reservas y valoraciones, sin entrar en anuncios.",
+          "logprobs": [],
+          "annotations": []
+        }
+      ],
+      "id": "msg_00467910-d55e-9f2d-a39a-a9ddb7aef384",
+      "role": "assistant",
+      "type": "message",
+      "status": "completed"
+    },
+    {
+      "id": "ws_00467910-d55e-9f2d-a39a-a9ddb7aef384_call-316b4e5f-aa89-4fe6-a49c-9d8f1c619637-2",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "find_in_page",
+        "url": "https://es.wallapop.com/user/factoryd-474056108",
+        "pattern": "cdn\\.wallapop\\.com|reservad|valoracion|reseña|reviews|Ventas|img"
+      }
+    },
+    {
+      "id": "tco_00467910-d55e-9f2d-a39a-a9ddb7aef384_call-316b4e5f-aa89-4fe6-a49c-9d8f1c619637-2",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "tco_00467910-d55e-9f2d-a39a-a9ddb7aef384_call-316b4e5f-aa89-4fe6-a49c-9d8f1c619637-2_LX4XMoiObuX2edPxSsnA9De80NIUWvhVsYBy8Ku8NE71hkLuvigbmWw816LSXmzZfKEghY7EYVpoIJ8ryHOspQTJ50VS+Z7XA3y1vUP0dg84vEa3uvdyHjlax0XQ2tZs1KJ+Vt9jb6tnCZvVEAhU0IgvMuCY4A2LHNtodkyQfNNDGH3dz+GdnG2t4cU9IrI5W1elQ5+XmwUSgafyNnSjfBPYlIG/RvgcMAZeeraTrATHXdXJyj6C15xwYt+uvqyE3NXvQzAR+K8/4Cx1wZVRzuvlAPrpZekok61Vrynwk5DHIbblMWZ0i0XPLe5DnuFd9Q0D3QBG16vR7VY5rHnzXo3lx0YBSMX4tVT+QGOSX5S/rCqIszydIYdZVKMGqHKnYq0eKBrymi4CtqQ66DIbebAIr7uo+hDoBRK64ESFzIogmrD2OMOn"
+    },
+    {
+      "id": "rs_00467910-d55e-9f2d-a39a-a9ddb7aef384",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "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"
+    },
+    {
+      "content": [
+        {
+          "type": "output_text",
+          "text": "{\"seller\": {\"reviews\": null, \"sales\": 125}, \"items\": [{\"title\": \"Lavavajillas Cecotec Bolero Aguazero 6203\", \"price\": 250, \"url\": \"https://es.wallapop.com/item/lavavajillas-cecotec-bolero-aguazero-6203-1333750903\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavavajillas Whirlpool 14 Servicios Blanco\", \"price\": 290, \"url\": \"https://es.wallapop.com/item/lavavajillas-whirlpool-14-servicios-blanco-1333750686\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Combi Cecotec No Frost 185x60\", \"price\": 380, \"url\": \"https://es.wallapop.com/item/frigorifico-combi-cecotec-no-frost-185x60-1333674495\", \"images\": null, \"reserved\": null}, {\"title\": \"Secadora Beko 8 kg Bomba de Calor\", \"price\": 349, \"url\": \"https://es.wallapop.com/item/secadora-beko-8-kg-bomba-de-calor-1329858835\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavavajillas Cecotec Bolero Aguazero 6710\", \"price\": 320, \"url\": \"https://es.wallapop.com/item/lavavajillas-cecotec-bolero-aguazero-6710-1333750436\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Combi Whirlpool No Frost Inox\", \"price\": 399, \"url\": \"https://es.wallapop.com/item/frigorifico-combi-whirlpool-no-frost-inox-1333672263\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Hotpoint Blanco 203x60cm\", \"price\": 299, \"url\": \"https://es.wallapop.com/item/frigorifico-hotpoint-blanco-203x60cm-1333593400\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora cecotec bolero dresscode 8 kg inverter\", \"price\": 250, \"url\": \"https://es.wallapop.com/item/lavadora-cecotec-bolero-dresscode-8-kg-inverter-1333584134\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora cecotec bolero 9 kg inverter\", \"price\": 230, \"url\": \"https://es.wallapop.com/item/lavadora-cecotec-bolero-9-kg-inverter-1333583199\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora cecotec dresscode 9kg 1400 rpm\", \"price\": 270, \"url\": \"https://es.wallapop.com/item/lavadora-cecotec-dresscode-9kg-1400-rpm-1333580806\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora cecotec bolero dresscode 10kg\", \"price\": 280, \"url\": \"https://es.wallapop.com/item/lavadora-cecotec-bolero-dresscode-10kg-1333579882\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora whirlpool carga superior 6.5 kg\", \"price\": 280, \"url\": \"https://es.wallapop.com/item/lavadora-whirlpool-carga-superior-6-5-kg-1333577767\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora whirlpool autodos 9 kg extrasilencioso\", \"price\": 450, \"url\": \"https://es.wallapop.com/item/lavadora-whirlpool-autodos-9-kg-extrasilencioso-1333576203\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora whirlpool Inverter clase A 9 kg inverter\", \"price\": 340, \"url\": \"https://es.wallapop.com/item/lavadora-whirlpool-inverter-clase-a-9-kg-inverter-1333575113\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora beko prosmartinverter 8 kg 1400 rpm\", \"price\": 220, \"url\": \"https://es.wallapop.com/item/lavadora-beko-prosmartinverter-8-kg-1400-rpm-1333573285\", \"images\": null, \"reserved\": null}, {\"title\": \"Vitrina Expositor Coca-Cola Cristal\", \"price\": 250, \"url\": \"https://es.wallapop.com/item/vitrina-expositor-coca-cola-cristal-1282557852\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Combi Johnson Blanco 177x55cm\", \"price\": 299, \"url\": \"https://es.wallapop.com/item/frigorifico-combi-johnson-blanco-177x55cm-1329128784\", \"images\": null, \"reserved\": null}, {\"title\": \"Placa de Inducción Cata 3 Fuegos\", \"price\": 185, \"url\": \"https://es.wallapop.com/item/placa-de-induccion-cata-3-fuegos-1329866945\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora Infiniton 6kg Inverter Clase A\", \"price\": 199, \"url\": \"https://es.wallapop.com/item/lavadora-infiniton-6kg-inverter-clase-a-1329850752\", \"images\": null, \"reserved\": null}, {\"title\": \"Microondas Thulos 20L con Grill Blanco\", \"price\": 69, \"url\": \"https://es.wallapop.com/item/microondas-thulos-20l-con-grill-blanco-1329846139\", \"images\": null, \"reserved\": null}, {\"title\": \"Horno Eléctrico Nevir 25L con Grill\", \"price\": 60, \"url\": \"https://es.wallapop.com/item/horno-electrico-nevir-25l-con-grill-1329842252\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora Johnson 10kg Inverter Clase A\", \"price\": 320, \"url\": \"https://es.wallapop.com/item/lavadora-johnson-10kg-inverter-clase-a-1329124012\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Combi Johnson No Frost Inox\", \"price\": 385, \"url\": \"https://es.wallapop.com/item/frigorifico-combi-johnson-no-frost-inox-1329070414\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora Johnson 7kg Inverter Clase A\", \"price\": 240, \"url\": \"https://es.wallapop.com/item/lavadora-johnson-7kg-inverter-clase-a-1329118698\", \"images\": null, \"reserved\": null}, {\"title\": \"Microondas Johnson 20L 700W Blanco\", \"price\": 55, \"url\": \"https://es.wallapop.com/item/microondas-johnson-20l-700w-blanco-1329138871\", \"images\": null, \"reserved\": null}, {\"title\": \"Radiador de Mica Orbegozo RMN 2000W\", \"price\": 75, \"url\": \"https://es.wallapop.com/item/radiador-de-mica-orbegozo-rmn-2000w-1329136911\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Combi Beko No Frost Blanco\", \"price\": 399, \"url\": \"https://es.wallapop.com/item/frigorifico-combi-beko-no-frost-blanco-1329079107\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Infiniton 1 Puerta 185x60 cm Blanco\", \"price\": 320, \"url\": \"https://es.wallapop.com/item/frigorifico-infiniton-1-puerta-185x60-cm-blanco-1313697346\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico expositor Bomann Negro\", \"price\": 220, \"url\": \"https://es.wallapop.com/item/frigorifico-expositor-bomann-negro-1259901990\", \"images\": null, \"reserved\": null}, {\"title\": \"Armario Frigorifico Industrial de acero inoxidable\", \"price\": 390, \"url\": \"https://es.wallapop.com/item/armario-frigorifico-industrial-de-acero-inoxidable-1293921857\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Bomann pequeño con congelador\", \"price\": 190, \"url\": \"https://es.wallapop.com/item/frigorifico-bomann-pequeno-con-congelador-1280522637\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Combi Bomann Negro 145x50cm\", \"price\": 220, \"url\": \"https://es.wallapop.com/item/frigorifico-combi-bomann-negro-145x50cm-1276116970\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Bomann Blanco 145x50cm\", \"price\": 180, \"url\": \"https://es.wallapop.com/item/frigorifico-bomann-blanco-145x50cm-1276115293\", \"images\": null, \"reserved\": null}, {\"title\": \"Vitrina expositor comida caliente self service\", \"price\": 395, \"url\": \"https://es.wallapop.com/item/vitrina-expositor-comida-caliente-self-service-1262240569\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Expositor Bomann Negro\", \"price\": 140, \"url\": \"https://es.wallapop.com/item/frigorifico-expositor-bomann-negro-1259903645\", \"images\": null, \"reserved\": null}, {\"title\": \"Campana extractora cristal negro 60cm\", \"price\": 80, \"url\": \"https://es.wallapop.com/item/campana-extractora-cristal-negro-60cm-1259908370\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Expositor Bomann Negro\", \"price\": 195, \"url\": \"https://es.wallapop.com/item/frigorifico-expositor-bomann-negro-1259902889\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Bomann 85x44cm Negro\", \"price\": 130, \"url\": \"https://es.wallapop.com/item/frigorifico-bomann-85x44cm-negro-1270331026\", \"images\": null, \"reserved\": null}, {\"title\": \"Congelador 3 cajones Bomann 85x44 cm Blanco\", \"price\": 130, \"url\": \"https://es.wallapop.com/item/congelador-3-cajones-bomann-85x44-cm-blanco-1270330802\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Bomann 85x44cm Blanco\", \"price\": 130, \"url\": \"https://es.wallapop.com/item/frigorifico-bomann-85x44cm-blanco-1270330260\", \"images\": null, \"reserved\": null}]}",
+          "logprobs": [],
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url": "https://es.wallapop.com/user/factoryd-474056108",
+              "start_index": 0,
+              "end_index": 0,
+              "title": "https://es.wallapop.com/user/factoryd-474056108"
+            }
+          ]
+        }
+      ],
+      "id": "msg_00467910-d55e-9f2d-a39a-a9ddb7aef384",
+      "role": "assistant",
+      "type": "message",
+      "status": "completed"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "reasoning": {
+    "effort": "high",
+    "summary": "detailed"
+  },
+  "temperature": 0.7,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "search_context_size": "medium",
+      "enable_image_understanding": false
+    }
+  ],
+  "top_p": 0.95,
+  "usage": {
+    "input_tokens": 17418,
+    "input_tokens_details": {
+      "cached_tokens": 11776
+    },
+    "output_tokens": 6666,
+    "output_tokens_details": {
+      "reasoning_tokens": 3708
+    },
+    "total_tokens": 24084,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 3,
+    "cost_in_usd_ticks": 721680000,
+    "server_side_tool_usage_details": {
+      "web_search_calls": 3,
+      "x_search_calls": 0,
+      "x_posts_fetched": 0,
+      "x_users_fetched": 0,
+      "code_interpreter_calls": 0,
+      "file_search_calls": 0,
+      "mcp_calls": 0,
+      "document_search_calls": 0,
+      "image_generation_calls": 0
+    },
+    "context_details": {
+      "input_tokens": 7697,
+      "output_tokens": 6179
+    }
+  },
+  "user": null,
+  "incomplete_details": null,
+  "status": "completed",
+  "store": true,
+  "metadata": {
+    "system_fingerprint": "fp_f434a5e7933eba9f"
+  },
+  "background": false,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "top_logprobs": 0,
+  "presence_penalty": 0.0,
+  "frequency_penalty": 0.0,
+  "prompt_cache_key": null,
+  "max_tool_calls": null,
+  "safety_identifier": null,
+  "error": null,
+  "instructions": null
+}
