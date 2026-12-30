@@ -1,6 +1,6 @@
 {
   "example": false,
-  "updated_at": "2026-12-29T15:27:01+00:00",
+  "updated_at": "2026-12-30T14:42:32+00:00",
   "seller": {
     "name": "Factory D",
     "wallapop_url": "https://es.wallapop.com/user/factoryd-474056108",
@@ -8,9 +8,39 @@
     "tagline": "Electrodomésticos nuevos con tara, con garantía.",
     "about": "En Factory D vendemos electrodomésticos nuevos con pequeños defectos estéticos: frigoríficos, lavadoras, congeladores, hornos y equipamiento para hostelería. Cada aparato indica en su anuncio la garantía que incluye.",
     "reviews": 5,
-    "sales": 125
+    "sales": 128
   },
   "items": [
+    {
+      "id": "secadora-whirlpool-7kg-de-condensacion-1339420272",
+      "title": "Secadora Whirlpool 7kg de Condensación",
+      "price": 180.0,
+      "currency": "EUR",
+      "category": "Lavadoras y secadoras",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/secadora-whirlpool-7kg-de-condensacion-1339420272",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": null
+    },
+    {
+      "id": "secadora-beko-8-kg-bomba-de-calor-1329858835",
+      "title": "Secadora Beko 8 kg Bomba de Calor",
+      "price": 349.0,
+      "currency": "EUR",
+      "category": "Lavadoras y secadoras",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/secadora-beko-8-kg-bomba-de-calor-1329858835",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": null
+    },
     {
       "id": "lavavajillas-cecotec-bolero-aguazero-6203-1333750903",
       "title": "Lavavajillas Cecotec Bolero Aguazero 6203",
@@ -50,21 +80,6 @@
       "image": null,
       "images": [],
       "url": "https://es.wallapop.com/item/frigorifico-combi-cecotec-no-frost-185x60-1333674495",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
-      "id": "secadora-beko-8-kg-bomba-de-calor-1329858835",
-      "title": "Secadora Beko 8 kg Bomba de Calor",
-      "price": 349.0,
-      "currency": "EUR",
-      "category": "Lavadoras y secadoras",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/secadora-beko-8-kg-bomba-de-calor-1329858835",
       "reserved": false,
       "shipping": false,
       "warranty": null,
@@ -132,21 +147,6 @@
       "size": null
     },
     {
-      "id": "lavadora-cecotec-bolero-9-kg-inverter-1333583199",
-      "title": "Lavadora cecotec bolero 9 kg inverter",
-      "price": 230.0,
-      "currency": "EUR",
-      "category": "Lavadoras y secadoras",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/lavadora-cecotec-bolero-9-kg-inverter-1333583199",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
       "id": "lavadora-cecotec-dresscode-9kg-1400-rpm-1333580806",
       "title": "Lavadora cecotec dresscode 9kg 1400 rpm",
       "price": 270.0,
@@ -155,21 +155,6 @@
       "image": null,
       "images": [],
       "url": "https://es.wallapop.com/item/lavadora-cecotec-dresscode-9kg-1400-rpm-1333580806",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
-      "id": "lavadora-cecotec-bolero-dresscode-10kg-1333579882",
-      "title": "Lavadora cecotec bolero dresscode 10kg",
-      "price": 280.0,
-      "currency": "EUR",
-      "category": "Lavadoras y secadoras",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/lavadora-cecotec-bolero-dresscode-10kg-1333579882",
       "reserved": false,
       "shipping": false,
       "warranty": null,
@@ -200,21 +185,6 @@
       "image": null,
       "images": [],
       "url": "https://es.wallapop.com/item/lavadora-whirlpool-autodos-9-kg-extrasilencioso-1333576203",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
-      "id": "lavadora-whirlpool-inverter-clase-a-9-kg-inverter-1333575113",
-      "title": "Lavadora whirlpool Inverter clase A 9 kg inverter",
-      "price": 340.0,
-      "currency": "EUR",
-      "category": "Lavadoras y secadoras",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/lavadora-whirlpool-inverter-clase-a-9-kg-inverter-1333575113",
       "reserved": false,
       "shipping": false,
       "warranty": null,
@@ -642,6 +612,36 @@
       "warranty": null,
       "condition": null,
       "size": "85 × 44 cm"
+    },
+    {
+      "id": "congelador-bomann-blanco-pequeno-1259912110",
+      "title": "Congelador Bomann Blanco Pequeño",
+      "price": 140.0,
+      "currency": "EUR",
+      "category": "Congeladores",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/congelador-bomann-blanco-pequeno-1259912110",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": null
+    },
+    {
+      "id": "frigorifico-bomann-1-puerta-blanco-1259910772",
+      "title": "Frigorífico Bomann 1 Puerta Blanco",
+      "price": 120.0,
+      "currency": "EUR",
+      "category": "Frigoríficos",
+      "image": null,
+      "images": [],
+      "url": "https://es.wallapop.com/item/frigorifico-bomann-1-puerta-blanco-1259910772",
+      "reserved": false,
+      "shipping": false,
+      "warranty": null,
+      "condition": null,
+      "size": null
     }
   ]
 }
