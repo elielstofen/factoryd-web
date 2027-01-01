@@ -1,6 +1,6 @@
 {
   "example": false,
-  "updated_at": "2026-12-31T14:54:24+00:00",
+  "updated_at": "2027-01-01T15:22:48+00:00",
   "seller": {
     "name": "Factory D",
     "wallapop_url": "https://es.wallapop.com/user/factoryd-474056108",
@@ -129,21 +129,6 @@
       "size": null
     },
     {
-      "id": "vitrina-expositor-comida-caliente-self-service-1262240569",
-      "title": "Vitrina expositor comida caliente self service",
-      "price": 395.0,
-      "currency": "EUR",
-      "category": "Hostelería",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/vitrina-expositor-comida-caliente-self-service-1262240569",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
       "id": "radiador-de-mica-orbegozo-rmn-2000w-1329136911",
       "title": "Radiador de Mica Orbegozo RMN 2000W",
       "price": 75.0,
@@ -210,36 +195,6 @@
       "size": null
     },
     {
-      "id": "frigorifico-expositor-bomann-negro-1259903645",
-      "title": "Frigorífico Expositor Bomann Negro",
-      "price": 140.0,
-      "currency": "EUR",
-      "category": "Hostelería",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-expositor-bomann-negro-1259903645",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
-      "id": "frigorifico-expositor-bomann-negro-1259902889",
-      "title": "Frigorífico Expositor Bomann Negro",
-      "price": 195.0,
-      "currency": "EUR",
-      "category": "Hostelería",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-expositor-bomann-negro-1259902889",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
       "id": "lavadora-cecotec-bolero-dresscode-8-kg-inverter-1333584134",
       "title": "Lavadora cecotec bolero dresscode 8 kg inverter",
       "price": 250.0,
@@ -283,36 +238,6 @@
       "warranty": null,
       "condition": null,
       "size": null
-    },
-    {
-      "id": "congelador-bomann-blanco-pequeno-1259912110",
-      "title": "Congelador Bomann Blanco Pequeño",
-      "price": 140.0,
-      "currency": "EUR",
-      "category": "Congeladores",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/congelador-bomann-blanco-pequeno-1259912110",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
-      "id": "frigorifico-bomann-blanco-145x50cm-1276115293",
-      "title": "Frigorífico Bomann Blanco 145x50cm",
-      "price": 180.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-bomann-blanco-145x50cm-1276115293",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": "145 × 50 cm"
     },
     {
       "id": "frigorifico-combi-beko-no-frost-blanco-1329079107",
@@ -435,28 +360,6 @@
       "size": null
     },
     {
-      "id": "frigorifico-combi-bomann-negro-145x50cm-1276116970",
-      "title": "Frigorífico Combi Bomann Negro 145x50cm",
-      "price": 220.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276116970/i6581521010.jpg?pictureSize=W800",
-      "images": [
-        "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276116970/i6581521010.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276116970/i6581521045.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276116970/i6581521059.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276116970/i6581521065.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276116970/i6581521070.jpg?pictureSize=W800",
-        "https://cdn.wallapop.com/images/10420/l3/rm/__/c10420p1276116970/i6581521077.jpg?pictureSize=W800"
-      ],
-      "url": "https://es.wallapop.com/item/frigorifico-combi-bomann-negro-145x50cm-1276116970",
-      "reserved": false,
-      "shipping": false,
-      "warranty": "2 años",
-      "condition": "Nuevo con tara",
-      "size": "145 × 50 cm"
-    },
-    {
       "id": "lavadora-infiniton-6kg-inverter-clase-a-1329850752",
       "title": "Lavadora Infiniton 6kg Inverter Clase A",
       "price": 199.0,
@@ -510,36 +413,6 @@
       "image": null,
       "images": [],
       "url": "https://es.wallapop.com/item/lavavajillas-cecotec-bolero-aguazero-6710-1333750436",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
-      "id": "frigorifico-bomann-1-puerta-blanco-1259910772",
-      "title": "Frigorífico Bomann 1 Puerta Blanco",
-      "price": 120.0,
-      "currency": "EUR",
-      "category": "Frigoríficos",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/frigorifico-bomann-1-puerta-blanco-1259910772",
-      "reserved": false,
-      "shipping": false,
-      "warranty": null,
-      "condition": null,
-      "size": null
-    },
-    {
-      "id": "campana-extractora-cristal-negro-60cm-1259908370",
-      "title": "Campana extractora cristal negro 60cm",
-      "price": 80.0,
-      "currency": "EUR",
-      "category": "Cocina",
-      "image": null,
-      "images": [],
-      "url": "https://es.wallapop.com/item/campana-extractora-cristal-negro-60cm-1259908370",
       "reserved": false,
       "shipping": false,
       "warranty": null,
