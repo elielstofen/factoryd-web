@@ -1,0 +1,192 @@
+{
+  "created_at": 1798898562,
+  "completed_at": 1798898610,
+  "id": "5fe4c227-5c8c-9143-a422-2a9d295b4566",
+  "max_output_tokens": null,
+  "model": "grok-4.7",
+  "object": "response",
+  "output": [
+    {
+      "id": "rs_5fe4c227-5c8c-9143-a422-2a9d295b4566",
+      "summary": [
+        {
+          "text": "Voy a abrir la página de perfil de Wallapop indicada para listar los productos en venta.",
+          "type": "summary_text"
+        }
+      ],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "2RP/SsNaHImxNQSpe3Ur24/trxjw1+ZMfuGsCuPcfm/PnSFGl5CeIYeRFt0Bj/lq6opQWdfb1MzfidrRRdqVRzbl9BdBu/D+n2KTeR2hSyU/GfRVfHD3NtHCaKRcROqOBr7jNlteaCRUsYLYxxAV0beIcmOUd8ZytA5p8bzxOdbhwH6Wn3eud3i7iWMKKy4KiznxF6r6oQiK5TXu1gOvSvDTSYWuAguGIc3fMqgIHmZ44RCeNst9Tt3ypjSLDVBS7m7yT69XeooflRotf9fL3TZYxA5eTJSPl4KDOjaqXflsWc1p9w6vQsD7HMSFGWvTjMlqWuvNe4caKlu7o/ylnr5QV6WhuFAq9fCo68+mVw"
+    },
+    {
+      "id": "ws_5fe4c227-5c8c-9143-a422-2a9d295b4566_call-9b76a4e9-17a1-4a2f-9b56-1b1d0728bc5c-0",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "open_page",
+        "url": "https://es.wallapop.com/user/factoryd-474056108"
+      }
+    },
+    {
+      "id": "ws_5fe4c227-5c8c-9143-a422-2a9d295b4566_call-9b76a4e9-17a1-4a2f-9b56-1b1d0728bc5c-1",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "site:es.wallapop.com/user/factoryd-474056108",
+        "sources": []
+      }
+    },
+    {
+      "id": "tco_5fe4c227-5c8c-9143-a422-2a9d295b4566_call-9b76a4e9-17a1-4a2f-9b56-1b1d0728bc5c-0",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "tco_5fe4c227-5c8c-9143-a422-2a9d295b4566_call-9b76a4e9-17a1-4a2f-9b56-1b1d0728bc5c-0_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"
+    },
+    {
+      "id": "tco_5fe4c227-5c8c-9143-a422-2a9d295b4566_call-9b76a4e9-17a1-4a2f-9b56-1b1d0728bc5c-1",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "tco_5fe4c227-5c8c-9143-a422-2a9d295b4566_call-9b76a4e9-17a1-4a2f-9b56-1b1d0728bc5c-1_gd/MzfHypooxAIM58QC5gQRTvfy6P/0hhrte1riRrTSrjgw7hqG9GZniRWgM6szwo8AQiP764ezO6dusIsoPBMTYdJUdlePYEn4"
+    },
+    {
+      "id": "rs_5fe4c227-5c8c-9143-a422-2a9d295b4566",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "FEB9zRPDBGkYeATiVEANq9qX+o6ebTD5BQ6u4DraIlCMVgzzKZYumVkhV+Qwqu1MHO9QyLRcPQMVVolnOPajDLJtRCqwspDfsT9r3MqeUeuBMJZJT+8fFa8ZkJvAL/mAyMuNy4W6wWgjgLKrGwhoVk/0iWdCdxBHxjh9bBXfkfj/AFqzjWKDxQu9xiyDepaxzrcJddaS1C5uiNhnXKTyfLtlghG3xMF2Gyew3GGQ2SzyyCMMDLkIaKBBkp0ctRKB7q9HheTn9skXNTDBeDbHCoh6Bb9HUb6ZSK8b+i8+iR0hhQQhuieJ+eO2mDEoBm5MiwDtAbkOcR1iPKD5Nxj4qXgNd/sxHCs0l2qj6K5wmon0WfujrBx2OjjJoamyI+NJABejk31SdvFPgrfbn7murZytvn09StwAUqL6YMAS2CTTqx9t5XpcRG+uLQXbPoahiRmshl39vYgEfJiS2UmWQee/p/Js7uE+lJe0VKH0YOqFLOW0Faqznj7GJXkWF6EDUgJlRQKXRqn3P4tgWAzRk7QSnK1q0cV3rPs8zCkucFxxH+W0LLp90H4qzFLoStY9zxXSHUV4PW+R2F/w9Vp/K1naq02tnZVJW8rs+PQ4yBu87g4aVJL5z7fRVo+2GcQz8JZ7WynZdvqhaaZm138qkLBkctjiMld6FYxtBnwdwN4LMb38cXxmedX0K1wEWT6YVDYRgnOnwZoVOxKS5hY/owxUVvDudRmBbhLsTdR7/y61kf03wXXVb3skmm9aYPPnoWQ1pVXIPPy8+A0yif5K9mB8lW1rCNfymKJigpHdfyR6frMvToZvAIkjA8b2t2VNTmVaV91Dfz6NqyxOHIYa11dP/YpX/wszUKG/d0fOLk03RVwjFdpzTv84Ch9og/l1JkWkQQwqaA0wPB7MPttJgg+SvN975sW8s1FUse1a25e+RBuN2pAgTkoN21npckOJTd9q0JTNfHakZeaELsiz01JEceibGZvWBeo0a44St4rogGUubgH6crqHhEhilY5v2GWZ1P/TpIk8SQhS/nXW0kjWc4TCZdrNR3sCaiyjnNzK6eLg9AA4u+QqboT2Xj7Zfeut9gXmz4B/D5LdPT9ditlzJJUVJQnPA1avOO2oKq0cDjLluStBuJUBaSVLDzeJSUgtxwvhPLNnS5HJtKj35fDdSQ/9gm3UYY2Ao3tvgU71ZWWiztMwYhvKh0AgyUUC/3Mr75TklQp45phv4GnPioqp07yPFKvvhOeA6FC3Tnhidr+RSsOf4SC848Hn18yRBobO3Pz7FX+LUWQRHIIZPZpvGVcCC9HNdl1vUFA0GbA6bxmKM4jtxtmGjD/n5KZcPddhv9DqRs2KhGoC+C1F/vt/iv6WPB8g88FeNLb+mCrINPxF+wNdNpEyb6PwpbLXVufL1jf1vqrLtzAfWfyMd0PcgpfViMy8e5dRdllYsRz7kn44Weygf6p0IuLoDAL+AeyHvBilKCWfhOOPoCsTOxmiOJ4wmtPrauw/RCQz5/Sk0i/vjbMnNlPC4j7ZgjsZZqynQx58ziCdvDCd5WIRuAQ6D940qHJFlOA9YFi0VB2rzIN1m28Zgi7nfV3WvnEM1Q5aGCvB0NmnVy7iEFMMs8GEEym6XPZ1A2LXIevuoaAQ0a4WbXXlQAqhXuTxYh2XE/VytoM/o9W447CASr7yeb9ETxIiDKD7eX2SvbDld7KvK0ig5OS3TFVVEy2hn2z40OJCa0aOaD26W1kWkSZkguHCfw"
+    },
+    {
+      "id": "ws_5fe4c227-5c8c-9143-a422-2a9d295b4566_call-9b76a4e9-17a1-4a2f-9b56-1b1d0728bc5c-2",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "open_page",
+        "url": "https://es.wallapop.com/user/factoryd-474056108"
+      }
+    },
+    {
+      "id": "ws_5fe4c227-5c8c-9143-a422-2a9d295b4566_call-9b76a4e9-17a1-4a2f-9b56-1b1d0728bc5c-3",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "find_in_page",
+        "url": "https://es.wallapop.com/user/factoryd-474056108",
+        "pattern": "cdn\\.wallapop\\.com|Reservad|valoracion|reseña|reviews|Ventas|item/"
+      }
+    },
+    {
+      "id": "tco_5fe4c227-5c8c-9143-a422-2a9d295b4566_call-9b76a4e9-17a1-4a2f-9b56-1b1d0728bc5c-2",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "tco_5fe4c227-5c8c-9143-a422-2a9d295b4566_call-9b76a4e9-17a1-4a2f-9b56-1b1d0728bc5c-2_fdDf43Q5A1MVXjBPaIlvjdikU3lymgRPW/wOsidkmHJBpf+/9y2OhEfzu7QETHXIufMol++oQw4b+J4vgLvOkhjlcFmWAQOC9CQ83Vl+et4zZwRZqOFv0dnd0WrAnOZVk+9UoM0TOV5o/ea8mpFzOBU63SNbBBjzPSvdTsB17EgLNLszMpBudMuJOd9l9QKyzkNvMlxt1WQeikqyAaaJ1DUlKFz20xRkXx+z3k2DcmDbmab5g/74W9ew52yXW8uov/5yKOMDN7ahFyfvDiJsDZm7hDzrh3EQMlhax9VwicxDT9hfQl+J8gD1y49VRVEbJUMe3DL6oKvGbVKhJwdwIVd19Q9nUwKJ6EbB4CRXJjL0O9NfNMJnOIa+Dz4/JXerfdPw+YqpEFUeW7aE+kWt565+U9rkqTVKe7zmipIpJoNWtPn2pYA5LzHqKjYag6Q4Zjv5p1gFBKwIHCPvpJUB6IfGf3725ssyyT4zBp2/zuT3ZYOoa62KZQvdJu942sshonkKg09vSsByQD4Cp6kZbtFBc3VLXLizcM3amthpYngDVKJ9zPiR/tocZr7Q7wrNGLVl71bSp+WQvPxNGRYscGWdMoQmTIiO+dM/fdYpI+IH8QFjKaHwRToWDD+zsHFN6Df7QWipxKwQ5vuY7B2sYmb5mPmKhtE1z19DysEETiPIBdOIO8qtgfmU+h459dGCtdCp3QfDL5GAxDuKqo0LkcZVZ83NOwh8JL7eX97mhUczPNhvqvHbFGY858Yzmj7d52vPTPP+mHfryaxM0kCcnJtneWHj4sT5TrwChNTNRBl/163Z"
+    },
+    {
+      "id": "tco_5fe4c227-5c8c-9143-a422-2a9d295b4566_call-9b76a4e9-17a1-4a2f-9b56-1b1d0728bc5c-3",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "tco_5fe4c227-5c8c-9143-a422-2a9d295b4566_call-9b76a4e9-17a1-4a2f-9b56-1b1d0728bc5c-3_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"
+    },
+    {
+      "id": "rs_5fe4c227-5c8c-9143-a422-2a9d295b4566",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed",
+      "encrypted_content": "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"
+    },
+    {
+      "content": [
+        {
+          "type": "output_text",
+          "text": "{\"seller\": {\"reviews\": null, \"sales\": 128}, \"items\": [{\"title\": \"Frigorífico Bomann 85x44cm Negro\", \"price\": 130, \"url\": \"https://es.wallapop.com/item/frigorifico-bomann-85x44cm-negro-1270331026\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Bomann 85x44cm Blanco\", \"price\": 130, \"url\": \"https://es.wallapop.com/item/frigorifico-bomann-85x44cm-blanco-1270330260\", \"images\": null, \"reserved\": null}, {\"title\": \"Congelador 3 cajones Bomann 85x44 cm Blanco\", \"price\": 130, \"url\": \"https://es.wallapop.com/item/congelador-3-cajones-bomann-85x44-cm-blanco-1270330802\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Infiniton 1 Puerta 185x60 cm Blanco\", \"price\": 320, \"url\": \"https://es.wallapop.com/item/frigorifico-infiniton-1-puerta-185x60-cm-blanco-1313697346\", \"images\": null, \"reserved\": null}, {\"title\": \"Armario Frigorifico Industrial de acero inoxidable\", \"price\": 390, \"url\": \"https://es.wallapop.com/item/armario-frigorifico-industrial-de-acero-inoxidable-1293921857\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico expositor Bomann Negro\", \"price\": 220, \"url\": \"https://es.wallapop.com/item/frigorifico-expositor-bomann-negro-1259901990\", \"images\": null, \"reserved\": null}, {\"title\": \"Secadora Whirlpool 7kg de Condensación\", \"price\": 180, \"url\": \"https://es.wallapop.com/item/secadora-whirlpool-7kg-de-condensacion-1339420272\", \"images\": null, \"reserved\": null}, {\"title\": \"Radiador de Mica Orbegozo RMN 2000W\", \"price\": 75, \"url\": \"https://es.wallapop.com/item/radiador-de-mica-orbegozo-rmn-2000w-1329136911\", \"images\": null, \"reserved\": null}, {\"title\": \"Horno Eléctrico Nevir 25L con Grill\", \"price\": 60, \"url\": \"https://es.wallapop.com/item/horno-electrico-nevir-25l-con-grill-1329842252\", \"images\": null, \"reserved\": null}, {\"title\": \"Vitrina Expositor Coca-Cola Cristal\", \"price\": 250, \"url\": \"https://es.wallapop.com/item/vitrina-expositor-coca-cola-cristal-1282557852\", \"images\": null, \"reserved\": null}, {\"title\": \"Microondas Johnson 20L 700W Blanco\", \"price\": 55, \"url\": \"https://es.wallapop.com/item/microondas-johnson-20l-700w-blanco-1329138871\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora cecotec bolero dresscode 8 kg inverter\", \"price\": 250, \"url\": \"https://es.wallapop.com/item/lavadora-cecotec-bolero-dresscode-8-kg-inverter-1333584134\", \"images\": null, \"reserved\": null}, {\"title\": \"Placa de Inducción Cata 3 Fuegos\", \"price\": 185, \"url\": \"https://es.wallapop.com/item/placa-de-induccion-cata-3-fuegos-1329866945\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora whirlpool carga superior 6.5 kg\", \"price\": 280, \"url\": \"https://es.wallapop.com/item/lavadora-whirlpool-carga-superior-6-5-kg-1333577767\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Combi Beko No Frost Blanco\", \"price\": 399, \"url\": \"https://es.wallapop.com/item/frigorifico-combi-beko-no-frost-blanco-1329079107\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Combi Johnson Blanco 177x55cm\", \"price\": 299, \"url\": \"https://es.wallapop.com/item/frigorifico-combi-johnson-blanco-177x55cm-1329128784\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Combi Whirlpool No Frost Inox\", \"price\": 399, \"url\": \"https://es.wallapop.com/item/frigorifico-combi-whirlpool-no-frost-inox-1333672263\", \"images\": null, \"reserved\": null}, {\"title\": \"Secadora Beko 8 kg Bomba de Calor\", \"price\": 349, \"url\": \"https://es.wallapop.com/item/secadora-beko-8-kg-bomba-de-calor-1329858835\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora beko prosmartinverter 8 kg 1400 rpm\", \"price\": 220, \"url\": \"https://es.wallapop.com/item/lavadora-beko-prosmartinverter-8-kg-1400-rpm-1333573285\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Hotpoint Blanco 203x60cm\", \"price\": 299, \"url\": \"https://es.wallapop.com/item/frigorifico-hotpoint-blanco-203x60cm-1333593400\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavavajillas Cecotec Bolero Aguazero 6203\", \"price\": 250, \"url\": \"https://es.wallapop.com/item/lavavajillas-cecotec-bolero-aguazero-6203-1333750903\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Combi Johnson No Frost Inox\", \"price\": 385, \"url\": \"https://es.wallapop.com/item/frigorifico-combi-johnson-no-frost-inox-1329070414\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora Infiniton 6kg Inverter Clase A\", \"price\": 199, \"url\": \"https://es.wallapop.com/item/lavadora-infiniton-6kg-inverter-clase-a-1329850752\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora Johnson 10kg Inverter Clase A\", \"price\": 320, \"url\": \"https://es.wallapop.com/item/lavadora-johnson-10kg-inverter-clase-a-1329124012\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora whirlpool autodos 9 kg extrasilencioso\", \"price\": 450, \"url\": \"https://es.wallapop.com/item/lavadora-whirlpool-autodos-9-kg-extrasilencioso-1333576203\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavavajillas Cecotec Bolero Aguazero 6710\", \"price\": 320, \"url\": \"https://es.wallapop.com/item/lavavajillas-cecotec-bolero-aguazero-6710-1333750436\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavavajillas Whirlpool 14 Servicios Blanco\", \"price\": 290, \"url\": \"https://es.wallapop.com/item/lavavajillas-whirlpool-14-servicios-blanco-1333750686\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora Johnson 7kg Inverter Clase A\", \"price\": 240, \"url\": \"https://es.wallapop.com/item/lavadora-johnson-7kg-inverter-clase-a-1329118698\", \"images\": null, \"reserved\": null}, {\"title\": \"Lavadora cecotec dresscode 9kg 1400 rpm\", \"price\": 270, \"url\": \"https://es.wallapop.com/item/lavadora-cecotec-dresscode-9kg-1400-rpm-1333580806\", \"images\": null, \"reserved\": null}, {\"title\": \"Microondas Thulos 20L con Grill Blanco\", \"price\": 69, \"url\": \"https://es.wallapop.com/item/microondas-thulos-20l-con-grill-blanco-1329846139\", \"images\": null, \"reserved\": null}, {\"title\": \"Frigorífico Combi Cecotec No Frost 185x60\", \"price\": 380, \"url\": \"https://es.wallapop.com/item/frigorifico-combi-cecotec-no-frost-185x60-1333674495\", \"images\": null, \"reserved\": null}]}",
+          "logprobs": [],
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url": "https://es.wallapop.com/user/factoryd-474056108",
+              "start_index": 0,
+              "end_index": 0,
+              "title": "https://es.wallapop.com/user/factoryd-474056108"
+            }
+          ]
+        }
+      ],
+      "id": "msg_5fe4c227-5c8c-9143-a422-2a9d295b4566",
+      "role": "assistant",
+      "type": "message",
+      "status": "completed"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "reasoning": {
+    "effort": "high",
+    "summary": "detailed"
+  },
+  "temperature": 0.7,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "search_context_size": "medium",
+      "enable_image_understanding": false
+    }
+  ],
+  "top_p": 0.95,
+  "usage": {
+    "input_tokens": 19464,
+    "input_tokens_details": {
+      "cached_tokens": 10752
+    },
+    "output_tokens": 5227,
+    "output_tokens_details": {
+      "reasoning_tokens": 2887
+    },
+    "total_tokens": 24691,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 4,
+    "cost_in_usd_ticks": 741620000,
+    "server_side_tool_usage_details": {
+      "web_search_calls": 4,
+      "x_search_calls": 0,
+      "x_posts_fetched": 0,
+      "x_users_fetched": 0,
+      "code_interpreter_calls": 0,
+      "file_search_calls": 0,
+      "mcp_calls": 0,
+      "document_search_calls": 0,
+      "image_generation_calls": 0
+    },
+    "context_details": {
+      "input_tokens": 10648,
+      "output_tokens": 4384
+    }
+  },
+  "user": null,
+  "incomplete_details": null,
+  "status": "completed",
+  "store": true,
+  "metadata": {
+    "system_fingerprint": "fp_f434a5e7933eba9f"
+  },
+  "background": false,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "top_logprobs": 0,
+  "presence_penalty": 0.0,
+  "frequency_penalty": 0.0,
+  "prompt_cache_key": null,
+  "max_tool_calls": null,
+  "safety_identifier": null,
+  "error": null,
+  "instructions": null
+}
